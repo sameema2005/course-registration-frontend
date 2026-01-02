@@ -1,0 +1,283 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  min-height: 100vh;
+}
+
+h1, h2 {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 3em;
+}
+
+h2 {
+  font-size: 2.2em;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Home Page Styles */
+.home {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.home h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 3.5em;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+  background: linear-gradient(45deg, #fff, #f0f0f0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 3px 3px 6px rgba(0,0,0,0.5); }
+  to { text-shadow: 3px 3px 10px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.5); }
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.course-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.course-card h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.course-card p {
+  color: #666;
+  margin: 5px 0;
+}
+
+/* Course Registration Page Styles */
+.course-registration {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  color: white;
+}
+
+.course-registration h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.8em;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+  background: linear-gradient(45deg, #fff, #e0f7ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.course-registration form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.course-registration label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.course-registration input,
+.course-registration select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.course-registration select {
+  background: white;
+  color: #333;
+}
+
+/* Enrolled Students Page Styles */
+.enrolled-students {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.enrolled-students h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 3.2em;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+  background: linear-gradient(45deg, #fff, #d4f8e8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: bounceIn 1.5s ease-out;
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.enrolled-students table {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.enrolled-students th,
+.enrolled-students td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.enrolled-students th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: bold;
+}
+
+.enrolled-students tr:nth-child(even) {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.enrolled-students tr:hover {
+  background: rgba(102, 126, 234, 0.2);
+}
+
+/* Common Styles */
+.error {
+  color: #ff6b6b;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.success {
+  color: #51cf66;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.form-field {
+  margin: 15px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .home, .course-registration, .enrolled-students {
+    margin: 10px;
+    padding: 20px 15px;
+  }
+  
+  .course-registration form {
+    padding: 20px;
+  }
+  
+  .enrolled-students table {
+    font-size: 14px;
+  }
+  
+  .enrolled-students th,
+  .enrolled-students td {
+    padding: 10px;
+  }
+}
